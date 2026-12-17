@@ -4,6 +4,8 @@ Hi! I'm Sanika, a Computer Science postgraduate student at Mumbai University.
 
 This is my personal portfolio website where I've put together a little about myself, my skills, internship experience, projects, and certifications.
 
+Link: https://sanikamunankar.github.io/sanika-portfolio/
+
 ## About Me
 
 I'm interested in software and web development. I enjoy learning new technologies and putting what I learn into practice through projects.
