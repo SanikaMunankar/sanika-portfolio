@@ -1,17 +1,51 @@
-# Sanika Munankar — Portfolio
+# Sanika Munankar | Portfolio
 
-A responsive, one-page portfolio made with plain HTML, CSS and JavaScript. The design uses a warm, editorial style rather than a technical dashboard aesthetic.
+Hi! I'm Sanika, a Computer Science postgraduate student at Mumbai University.
 
-## Run locally
-Open `index.html` in a browser. No build tools or dependencies are required.
+This is my personal portfolio website where I've put together a little about myself, my skills, internship experience, projects, and certifications.
 
-## Publish with GitHub Pages
-1. Create a GitHub repository named `sanika-portfolio`.
-2. Upload all files in this folder to the repository root.
-3. Open **Settings → Pages**.
-4. Select **Deploy from a branch**, choose `main` and `/ (root)`, then save.
+## About Me
 
-## Before publishing
-- Confirm the résumé PDF is current.
-- Add public GitHub repository/demo links to projects when ready.
-- Check your contact details and social links.
+I'm interested in software and web development. I enjoy learning new technologies and putting what I learn into practice through projects.
+
+I've worked with Python, Django, Java, HTML, CSS, JavaScript, SQL, and Firebase.
+
+I'm currently looking for software development internship opportunities where I can gain practical experience and improve my skills.
+
+## What's Inside
+
+- About Me
+- Technical Skills
+- Internship Experience
+- Projects
+- Certifications
+- Education
+- Achievements
+- Contact Information
+
+## Built With
+
+- HTML
+- CSS
+- JavaScript
+
+## Running Locally
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/SanikaMunankar/sanika-portfolio.git
+   ```
+
+2. Open the project folder in VS Code.
+3. Open `index.html` in your browser, or use the Live Server extension.
+
+## Find Me Here
+
+- [GitHub](https://github.com/SanikaMunankar)
+- [LinkedIn](https://linkedin.com/in/sanika-munankar)
+- Email: sanikamunankar2006@gmail.com
+
+---
+
+Thanks for visiting!
